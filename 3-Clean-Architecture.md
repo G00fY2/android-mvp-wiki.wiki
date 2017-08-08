@@ -55,4 +55,7 @@ The repository pattern (in the context of Android development) describes the dat
 
 _Example: When getting a user by id, the disk cache data source will be selected if the user already exists in cache, otherwise and HTTP request to an web api will be send to retrieve the data and later save it to the disk cache._
 
+3.5 Advantages
+- independent of frameworks, ui, databases: business rules are not bound to specific implementations
+- testability: business rules can be tested without external elements
 
