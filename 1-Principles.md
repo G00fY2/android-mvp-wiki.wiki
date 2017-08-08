@@ -4,7 +4,7 @@ To achieve manageable, testable and thus easily maintainable code we first need 
 
 ***
 
-# 1.1 SOLID
+## 1.1 SOLID
 
 Initial| Principle
 --- | ---
@@ -16,6 +16,6 @@ Initial| Principle
 
 ***
 
-# 1.2 Basic ideas
+## 1.2 Basic ideas
 
 Object-oriented programming languages allow developers to design software providing `separation of concerns`. The MVP pattern is based on this idea. Just like the MVP pattern, people in the Android community quickly began to port existing software models to the Android world. The Otto library from Square was a first approach to decouple components and dependencies inside of Android applications by implementing the event bus pattern known from Java Swing applications. It was the predecessor of RxJava/RxAndroid. 
