@@ -2,8 +2,6 @@
 Many parts of Android and the Android SDK were not written with great adaptability and flexibility in mind.
 To achieve manageable, testable and thus easily maintainable code we first need to look at some of the most important design principles in the world of Object Oriented Programming.
 
-***
-
 ## 1.1 SOLID
 
 Initial| Principle
@@ -14,7 +12,6 @@ Initial| Principle
 **I** (ISP) | **Interface segregation:** specific interfaces for clients instead implementing general-purpose interface
 **D** (DIP) | **Dependency inversion:** higher level modules should not depend on lower ones, both should depend on abstraction / abstraction should not depend on details
 
-***
 
 ## 1.2 Basic ideas
 
